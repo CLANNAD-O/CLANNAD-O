@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/banner-moe.png" alt="CLANNAD-O Banner" width="85%" />
+  <a href="https://udonalium0625.fanbox.cc/posts/8249235">
+    <img src="./assets/profile-art.jpg" alt="CLANNAD-O Banner" width="380" />
+  </a>
 </p>
 
 <h1 align="center">hi, i'm <a href="https://github.com/CLANNAD-O">CLANNAD-O</a>!</h1>
